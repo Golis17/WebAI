@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier League Hub - Latest News & Teams</title>
+    <meta name="description" content="Your ultimate destination for Premier League news, team information, and match updates">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#38003C",
+                        secondary: "#00FF85",
+                        accent: "#E90052"
+                    },
+                    fontFamily: {
+                        'premier': ['Arial', 'Helvetica', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-gray-50 font-premier">
+    <!-- Header Section -->
+    <header class="bg-primary text-white shadow-lg">
+        <div class="container mx-auto px-4">
+            <nav class="flex items-center justify-between py-4">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center">
+                        <i class="fas fa-futbol text-primary text-lg"></i>
+                    </div>
+                    <h1 class="text-2xl font-bold">Premier League Hub</h1>
+                </div>
+                
+    
+
+                <div class="md:hidden">
+                    <button class="text-white focus:outline-none" onclick="toggleMobileMenu()">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden py-4 border-t border-gray-600">
+                <div class="flex flex-col space-y-3">
+                    <a href="#" class="nav-link hover:text-secondary transition-colors duration-300" onclick="navigateTo('home')">Home</a>
+                    <a href="#" class="nav-link hover:text-secondary transition-colors duration-300" onclick="navigateTo('teams')">Teams</a>
+                    <a href="#" class="nav-link hover:text-secondary transition-colors duration-300" onclick="navigateTo('news')">News</a>
+                    <a href="#" class="nav-link hover:text-secondary transition-colors duration-300" onclick="navigateTo('fixtures')">Fixtures</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-purple-900 text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">English Premier League</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">The most exciting football league in the world featuring 20 elite clubs competing for glory</p>
+            <div class="flex justify-center space-x-4">
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <!-- Featured Teams Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Top Premier League Teams</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Manchester City Card -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-48 bg-gradient-to-r from-sky-400 to-blue-600 relative">
+                        <img src="https://picsum.photos/600/400?random=1" alt="Manchester City stadium and players" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <h3 class="text-2xl font-bold text-white">Manchester City</h3>
+                            <p class="text-blue-200">Multiple Premier League Champions</p>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-sky-500 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-trophy text-white"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-800">7 Premier League Titles</p>
+                            </div>
+                        </div>
+                        
+                        <p class="text-gray-600 mb-6">One of the most dominant teams in recent Premier League history with world-class talent and tactical excellence.</p>
+                        
+                        <button class="w-full bg-gradient-to-r from-sky-500 to-blue-600 text-white py-3 rounded-lg font-bold hover:from-sky-600 hover:to-blue-700 transition-all duration-300 transform hover:scale-105">
+                           <a href="manchester-city-team-page.html">Visit Manchester City Page</a> 
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Liverpool Card -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-48 bg-gradient-to-r from-red-500 to-red-700 relative">
+                        <img src="https://picsum.photos/600/400?random=2" alt="Liverpool stadium and fans" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <h3 class="text-2xl font-bold text-white">Liverpool FC</h3>
+                            <p class="text-red-200">Historic Club with Rich Legacy</p>
+                        </div>
+                    </div>
+                    
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-red-500 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-crown text-white"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-800">19 League Titles</p>
+                            </div>
+                        </div>
+                        
+                        <p class="text-gray-600 mb-6">A legendary club with passionate fans, known for their attacking football and historic Anfield atmosphere.</p>
+                        
+                        <button class="w-full bg-gradient-to-r from-red-500 to-red-700 text-white py-3 rounded-lg font-bold hovnaer:from-red-600 hover:to-red-800 transition-all duration-300 transform hover:scale-105">
+                          <a href="liverpool-fc-team-page.html">Visit Liverpool FC Page</a>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+
+    <!-- League Table Preview -->
+    <section class="bg-white rounded-xl shadow-lg p-6 mb-16">
+        <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">Current Standings</h2>
+        <div class="overflow-x-auto">
+            <table class="w-full text-sm md:text-base">
+                <thead class="bg-primary text-white">
+                    <tr>
+                        <th class="py-3 px-4 text-left">Position</th>
+                        <th class="py-3 px-4 text-left">Team</th>
+                        <th class="py-3 px-4 text-center">Played</th>
+                        <th class="py-3 px-4 text-center">Points</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="border-b hover:bg-gray-50">
+                        <td class="py-3 px-4 font-bold">1</td>
+                        <td class="py-3 px-4">Manchester City</td>
+                        <td class="py-3 px-4 text-center">38</td>
+                        <td class="py-3 px-4 text-center font-bold">91</td>
+                    </tr>
+                    <tr class="border-b hover:bg-gray-50">
+                        <td class="py-3 px-4 font-bold">2</td>
+                        <td class="py-3 px-4">Liverpool</td>
+                        <td class="py-3 px-4 text-center">38</td>
+                        <td class="py-3 px-4 text-center font-bold">90</td>
+                    </tr>
+                    <tr class="border-b hover:bg-gray-50">
+                        <td class="py-3 px-4">3</td>
+                        <td class="py-3 px-4">Chelsea</td>
+                        <td class="py-3 px-4 text-center">38</td>
+                        <td class="py-3 px-4 text-center">74</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="text-center mt-6">
+            <button class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-purple-800 transition-colors duration-300" onclick="navigateTo('standings')">
+            View Full Table
+            </button>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-gray-800 text-white py-12">
+    <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+            <h3 class="text-xl font-bold mb-4">Premier League Hub</h3>
+            <p class="text-gray-400">Your ultimate destination for all things Premier League football.</p>
+        </div>
+
+        <div>
+            <h4 class="font-semibold mb-4">Quick Links</h4>
+            <ul class="space-y-2">
+                <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300" onclick="navigateTo('home')">Home</a></li>
+                <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300" onclick="navigateTo('teams')">Teams</a></li>
+                <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300" onclick="navigateTo('news')">News</a></li>
+                <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300" onclick="navigateTo('fixtures')">Fixtures</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-semibold mb-4">Top Teams</h4>
+            <ul class="space-y-2">
+                <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300" onclick="navigateToTeam('manchester-city')">Manchester City</a></li>
+                <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300" onclick="navigateToTeam('liverpool')">Liverpool FC</a></li>
+                <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300" onclick="navigateToTeam('chelsea')">Chelsea FC</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-semibold mb-4">Connect</h4>
+            <div class="flex space-x-4">
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <i class="fab fa-twitter text-xl"></i>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <i class="fab fa-facebook text-xl"></i>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+                    <i class="fab fa-instagram text-xl"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+        <p>&copy; 2024 Premier League Hub. All rights reserved.</p>
+        <p class="mt-2">This site is not affiliated with the official Premier League.</p>
+    </div>
+</footer>
+
+<script>
+    // Define navigation data
+    const navigationData = {
+        "home": {
+            "title": "Premier League Hub - Home",
+            "content": "Welcome to the Premier League Hub"
+        },
+        "teams": {
+            "title": "Premier League Teams",
+            "content": "All 20 Premier League teams information"
+        },
+        "news": {
+            "title": "Latest Premier League News",
+            "content": "Breaking news and updates"
+        },
+        "fixtures": {
+            "title": "Match Fixtures & Results",
+            "content": "Upcoming matches and results"
+        },
+        "standings": {
+            "title": "Premier League Table",
+            "content": "Current league standings"
+        }
+    };
+
+    // Team pages data
+    const teamPages = {
+        "manchester-city": {
+            "title": "Manchester City - Team Profile",
+            "content": "Detailed information about Manchester City"
+        },
+        "liverpool": {
+            "title": "Liverpool FC - Team Profile",
+            "content": "Detailed information about Liverpool FC"
+        }
+    };
+
+    // Navigation function
+    function navigateTo(page) {
+        event.preventDefault();
+        const pageData = navigationData[page];
+        if (pageData) {
+            document.title = pageData.title;
+            alert("Navigating to: " + pageData.title + "\n\n" + pageData.content);
+        }
+    }
+
+    // Team navigation function
+    function navigateToTeam(team) {
+        event.preventDefault();
+        const teamData = teamPages[team];
+        if (teamData) {
+            document.title = teamData.title;
+            alert("Opening team page: " + teamData.title + "\n\nThis would navigate to a detailed page about " + team.replace('-', ' ') + " with player profiles, match history, and statistics.");
+        }
+    }
+
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+        const mobileMenu = document.getElementById("mobileMenu");
+        mobileMenu.classList.toggle("hidden");
+    }
+
+    // Initialize page
+    document.addEventListener("DOMContentLoaded", function() {
+        console.log("Premier League Hub initialized");
+    });
+</script>
+</body>
+</html>
